@@ -1,16 +1,112 @@
-# React + Vite
+# HIREVIA – AI-Powered Job Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+HIREVIA is a modern AI-powered job portal designed to simplify the job search and recruitment process. It connects job seekers with opportunities and provides AI-based resume analysis to help candidates improve their resumes.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **User Authentication:** Sign up and login functionality.
+- **User Profile:** Create and update personal and professional details.
+- **Job Listings:** Browse and search available job opportunities.
+- **Save Jobs:** Save interesting job listings.
+- **Job Applications:** Apply for jobs and view application history.
+- **AI Resume Analyzer:** Upload a PDF resume and receive AI-powered feedback.
+- **Resume Upload:** Upload and store resume files.
+- **Admin Dashboard:** Manage job listings and view registered users.
+- **Responsive Design:** User-friendly interface for desktop and mobile devices.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Frontend**
+- React.js
+- Vite
+- HTML
+- CSS
+- JavaScript
 
-## Expanding the ESLint configuration
+**Backend**
+- Node.js
+- Express.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Database**
+- PostgreSQL
+
+**AI Integration**
+- Google Gemini API
+
+## Project Structure
+
+```text
+Hirevia/
+├── backend/
+│   ├── db.js
+│   ├── server.js
+│   └── package.json
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── AdminPanel.jsx
+│   ├── Login.jsx
+│   ├── Signup.jsx
+│   └── Profile.jsx
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/rachana24beit/Hirevia.git
+cd Hirevia
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Install backend dependencies
+
+```bash
+cd backend
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file inside the backend folder.
+
+Add the required PostgreSQL database credentials, JWT secret, and Gemini API key using the variable names expected by the backend code.
+
+### 5. Start the backend
+
+From the backend folder, run:
+
+```bash
+node server.js
+```
+
+### 6. Start the frontend
+
+Open another terminal in the main Hirevia folder and run:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## Security
+
+- API keys and database credentials must remain private.
+- Never upload `.env` files or user-uploaded resumes to GitHub.
+
+## Project Goal
+
+The goal of HIREVIA is to make job searching easier and help candidates improve their resumes through AI-powered insights.
+
+---
+
+**Developed as an Internship Project.**
